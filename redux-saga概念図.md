@@ -1,0 +1,2 @@
+![](https://trello-attachments.s3.amazonaws.com/58b5165fe9c4132d49135b01/58b5166d7f831532f8a79fd1/b0522d94575aa76ba03ccb8bb8697659/redux-saga-1.png)
+![](https://trello-attachments.s3.amazonaws.com/58b5165fe9c4132d49135b01/58b5166d7f831532f8a79fd1/ea11b1142cc4e30e69678314281b0f91/redux-saga-2.png)
