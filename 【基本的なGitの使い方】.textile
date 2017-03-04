@@ -1,6 +1,7 @@
 【基本的なGitの使い方】
 　・trelloのTodoでタスクを確認
 　・Github shellでブランチを作成(自身のローカルの開発環境)
+　　$git checkout -b no10  (GitHub配下)
 　・編集したいファイルを開き編集する
 　・編集したファイルを保存する
 　・コマンド[git add .]
